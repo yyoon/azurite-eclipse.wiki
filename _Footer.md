@@ -1,1 +1,1 @@
-Copyright (c) 2012-2014 Carnegie Mellon University
+Copyright &copy; 2012-2014 Carnegie Mellon University
