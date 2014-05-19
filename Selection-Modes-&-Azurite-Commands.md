@@ -14,7 +14,7 @@ Some part of code can be selected within the Eclipse code editor, which programm
 
 ![](http://www.cs.cmu.edu/~azurite/images/code-selection01.png)
 
-Although this selection mechanism itself is not a new feature, Azurite provides a number of commands that operate on the currently selected code in the editor. 
+Although this selection mechanism itself is not a new feature, Azurite provides a number of commands that operate on the currently selected code in the editor.
 
 ![](http://www.cs.cmu.edu/~azurite/images/menu-selected-code.png)
 
@@ -55,3 +55,6 @@ This command launches a [[Code History Diff View]], where you can see the fine-g
 
 ## Rectangle Selection in the Timeline View
 
+In the [[Timeline View]], one or more rectangles can be selected in various ways.
+
+Rectangles (edit operations) can be selected manually by clicking the rectangles (⌘+Click or Ctrl+Click to toggle selection), or by dragging an area in the timeline. Alternatively, rectangles can be selected as a result of [[Select Corresponding Rectangles]] command, or [[History Search]] command.
