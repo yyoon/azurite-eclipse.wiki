@@ -14,4 +14,6 @@
 
    ![](http://www.cs.cmu.edu/~azurite/images/update.png)
 
+Prev: [[Installing Azurite|Installing Azurite]]
+
 [[Back to Home|Home]]
