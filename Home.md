@@ -2,7 +2,7 @@
 * Install / Update / Uninstall
     * [[Installing Azurite|Installing Azurite]]
     * [[Updating Azurite|Updating Azurite]]
-    * [[Uninstalling Azurite|Uninstall]]
+    * [[Uninstalling Azurite|Uninstalling Azurite]]
 * Using Azurite
     * [[Timeline View|TimelineView]]
     * [[Code History Diff View|CodeHistoryDiff]]
