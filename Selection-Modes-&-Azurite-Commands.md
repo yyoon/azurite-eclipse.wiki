@@ -60,7 +60,7 @@ In the [[Timeline View]], one or more rectangles can be selected. The selected r
 ![](http://www.cs.cmu.edu/~azurite/images/rect-selection01.png)
 
 Rectangles can be selected in a variety of ways.
-Rectangles (or edit operations) can be selected manually by clicking the rectangles (⌘+Click or Ctrl+Click to toggle selection), or by dragging an area in the timeline. Alternatively, rectangles can be selected as a result of [[Select Corresponding Rectangles|Selection Modes & Azurite Commands#select-corresponding-rectangles]] command, or [[History Search]] command.
+Rectangles (or edit operations) can be selected manually by clicking the rectangles (⌘+Click or Ctrl+Click to toggle selection), or by dragging an area in the timeline. Alternatively, rectangles can be selected as a result of [Select Corresponding Rectangles](#select-corresponding-rectangles) command, or [[History Search]] command.
 
 Once some rectangles are selected, you can invoke a number of commands.
 
@@ -74,3 +74,8 @@ These menus are enabled only when there are one or more selected rectangles in t
 ### Selective Undo
 
 Undoes only the currently selected edits, while keeping the other edits unchanged.
+
+
+### Jump to the Code
+
+This command is enabled only when there is exactly one rectangle selected.
