@@ -76,5 +76,6 @@ To resolve this problem, Azurite provides _compact mode_, which is used by defau
 We kept the real-time mode as an option because it can be useful in some situations. For instance, you could better reconstruct your previous working context by seeing the size of the gaps and grouping the edits temporally. You can switch between the two modes at any time.
 
 
+* Next: [[Selection Modes]]
 
 [[Back to Home|Home]]
