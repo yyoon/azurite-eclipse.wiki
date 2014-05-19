@@ -27,7 +27,7 @@ These menus are enabled only if there is some code selected in the active code e
 
 This command searches through the history for all the edit operations performed on the currently selected region of code. The resulting rectangles are highlighted on the Timeline view.
 
-![](http://www.cs.cmu.edu/~azurite/images/code-selection02.png)
+![](http://www.cs.cmu.edu/~azurite/images/code-selection01.png)
 
 With the resulting rectangle selection, you can invoke other commands that operate on the selected rectangles, such as selective undo.
 
