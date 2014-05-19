@@ -34,7 +34,7 @@ With the resulting rectangle selection, you can invoke other commands that opera
 
 ### Undo Everything in Region
 
-This command undoes all the edits performed on the selected region of code, which is a shortcut for [[Select Corresponding Rectangles|Selection Modes & Azurite Commands#select-corresponding-rectangles]] followed by [[Selective Undo|Selection Modes & Azurite Commands#selective-undo]].
+This command undoes all the edits performed on the selected region of code, which is a shortcut for [Select Corresponding Rectangles](#select-corresponding-rectangles) followed by [Selective Undo](#selective-undo).
 
 This undo command is a form of selective undo, because it does NOT undo the other edits performed outside the selected region. This is a **significant benefit over the traditional undo command (^Z)**, which can only undo all the intermixed edits together, in reverse chronological order.
 
