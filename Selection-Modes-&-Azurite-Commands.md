@@ -55,8 +55,11 @@ This command launches a [[Code History Diff View]], where you can see the fine-g
 
 ## Rectangle Selection in the Timeline View
 
-In the [[Timeline View]], one or more rectangles can be selected in various ways.
+In the [[Timeline View]], one or more rectangles can be selected. The selected rectangles are indicated by yellow outlines around them. The selection can span across multiple files, and the selected rectangles do not need to be contiguous.
 
+![](http://www.cs.cmu.edu/~azurite/images/rect-selection01.png)
+
+Rectangles can be selected in a variety of ways.
 Rectangles (or edit operations) can be selected manually by clicking the rectangles (⌘+Click or Ctrl+Click to toggle selection), or by dragging an area in the timeline. Alternatively, rectangles can be selected as a result of [[Select Corresponding Rectangles|Selection Modes & Azurite Commands#select-corresponding-rectangles]] command, or [[History Search]] command.
 
 Once some rectangles are selected, you can invoke a number of commands.
