@@ -9,6 +9,7 @@
     * [[Code History Diff View]]
     * [[History Search]]
     * [[Undo In Region]]
+    * [[Interactive Selective Undo]]
 * [[Example Use Cases]]
 * [[Sending the Log Files|Sending Logs]]
 
