@@ -29,6 +29,6 @@ On Windows, Azurite requires Internet Explorer 9 or higher to display the timeli
 
    Follow the instructions shown in the wizard.
 
-Next: [[Updating Azurite||Updating-Azurite]]
+Next: [[Updating Azurite|Updating Azurite]]
 
 [[Back to Home|Home]]
