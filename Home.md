@@ -5,7 +5,7 @@
     * [[Uninstalling Azurite]]
 * Using Azurite
     * [[Timeline View]]
-    * [[Selection Modes]]
+    * [[Selection Modes & Azurite Commands]]
     * [[Code History Diff View]]
     * [[History Search]]
     * [[Undo In Region]]
