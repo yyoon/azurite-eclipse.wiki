@@ -27,4 +27,6 @@ On Windows, Azurite requires Internet Explorer 9 or higher to display the timeli
 
    ![](http://www.cs.cmu.edu/~azurite/images/install-04.png)
 
+   Follow the instructions shown in the wizard.
+
 [[Back to Home|Home]]
