@@ -53,6 +53,9 @@ More detailed information of each edit is shown as a tooltip which is shown on m
 
 ![](http://www.cs.cmu.edu/~azurite/images/tooltip.png)
 
+In this screenshot, the blue rectangle corresponds to an edit performed at 9:51pm, 02/28/2013.
+This edit replaced a constant number "800" with a variable named "width".
+
 
 ## Linear History Model
 
