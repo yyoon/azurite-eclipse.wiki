@@ -36,4 +36,22 @@ With the resulting rectangle selection, you can invoke other commands that opera
 
 This command undoes all the edits performed on the selected region of code, which is a shortcut for "Select Corresponding Rectangles" and then "Selective Undo".
 
-Note that this command does NOT undo the other edits 
+This undo command is a form of selective undo, because it does NOT undo the other edits performed outside the selected region. This is a **significant benefit over the traditional undo command (^Z)**, which can only undo all the intermixed edits together, in reverse chronological order.
+
+The resulting changes from this undo command are also added to the end of the history, so that this undo command can also be undone in the future, if needed.
+
+
+### Stepwise Undo in Region
+
+**Shortcut Key: (⌥⇧⌘Z on Mac, Ctrl+Alt+Shift+Z on Others)**
+
+Similar to the previous command, this command undoes the edits performed on the selected region of code, one edit at a time. You can select a region of code, invoke this command one or more times until the selected code gets back to the desired version.
+
+
+### Launch Code History Diff
+
+This command launches a [[Code History Diff View]], where you can see the fine-grained evolution history in a side-by-side diff panel. See [[Code History Diff View]] for more details.
+
+
+## Rectangle Selection in the Timeline View
+
