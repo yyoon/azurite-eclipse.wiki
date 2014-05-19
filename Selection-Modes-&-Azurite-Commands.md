@@ -57,4 +57,17 @@ This command launches a [[Code History Diff View]], where you can see the fine-g
 
 In the [[Timeline View]], one or more rectangles can be selected in various ways.
 
-Rectangles (edit operations) can be selected manually by clicking the rectangles (⌘+Click or Ctrl+Click to toggle selection), or by dragging an area in the timeline. Alternatively, rectangles can be selected as a result of [[Select Corresponding Rectangles|Selection Modes & Azurite Commands#select-corresponding-rectangles]] command, or [[History Search]] command.
+Rectangles (or edit operations) can be selected manually by clicking the rectangles (⌘+Click or Ctrl+Click to toggle selection), or by dragging an area in the timeline. Alternatively, rectangles can be selected as a result of [[Select Corresponding Rectangles|Selection Modes & Azurite Commands#select-corresponding-rectangles]] command, or [[History Search]] command.
+
+Once some rectangles are selected, you can invoke a number of commands.
+
+![](http://www.cs.cmu.edu/~azurite/images/menu-selected-rects.png)
+
+![](http://www.cs.cmu.edu/~azurite/images/toolbar-selected-rects.png)
+
+These menus are enabled only when there are one or more selected rectangles in the [[Timeline View]].
+
+
+### Selective Undo
+
+Undoes only the currently selected edits, while keeping the other edits unchanged.
