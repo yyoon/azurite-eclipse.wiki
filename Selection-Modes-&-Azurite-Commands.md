@@ -57,4 +57,4 @@ This command launches a [[Code History Diff View]], where you can see the fine-g
 
 In the [[Timeline View]], one or more rectangles can be selected in various ways.
 
-Rectangles (edit operations) can be selected manually by clicking the rectangles (⌘+Click or Ctrl+Click to toggle selection), or by dragging an area in the timeline. Alternatively, rectangles can be selected as a result of [[#Select Corresponding Rectangles]] command, or [[History Search]] command.
+Rectangles (edit operations) can be selected manually by clicking the rectangles (⌘+Click or Ctrl+Click to toggle selection), or by dragging an area in the timeline. Alternatively, rectangles can be selected as a result of [[Select Corresponding Rectangles|Selection Modes & Azurite Commands#select-corresponding-rectangles]] command, or [[History Search]] command.
