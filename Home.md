@@ -1,4 +1,4 @@
-## Contents
+## Azurite Documentation
 * Install / Update / Uninstall
     * [[Installing Azurite|Installing Azurite]]
     * [[Updating Azurite|Updating Azurite]]
