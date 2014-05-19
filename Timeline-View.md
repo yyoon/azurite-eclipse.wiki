@@ -1,6 +1,3 @@
-# Timeline View
-
-
 ## Opening the Timeline View
 
 Timeline view is the most basic user interface where users can see the code edit history and interact with the history. To open the timeline view, click "Azurite -> Timeline View -> Open Timeline".
