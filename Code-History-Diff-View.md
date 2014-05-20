@@ -15,7 +15,9 @@ The diffs between the two code snippets are marked, as in usual visual diff UIs.
 
 You can select an arbitrary region of code from the code editor, and invoke [[Launch Code History Diff|Selection Modes & Azurite Commands#launch-code-history-diff]] command to see this view for the specified region.
 
-(video to be added)
+**Click to watch the video ↓**
+
+<a href="http://youtu.be/eMtzIKHquOI?hd=1" target="_blank"><img src="http://img.youtube.com/vi/eMtzIKHquOI/maxresdefault.jpg" alt="Watch the video" width="640" /></a>
 
 NOTE: In the current version of Azurite, the code history diff view might appear as a hidden tab stacked behind other tabbed views at the bottom of Eclipse screen. You can simply move the view to a desired location.
 
