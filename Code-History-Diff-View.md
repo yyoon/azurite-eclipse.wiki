@@ -28,17 +28,17 @@ There are two different ways to move back and forth through the history.
 
 First, you can drag the orange time marker in the [[Timeline View]] with mouse to see how the code looked at the time at which the marker is pointing. This is similar to how time markers work in video editors. The code snippet shown on the right panel changes instantaneously as the marker is moved, and diffs are recalculated as well.
 
-Alternatively, you can use the "Prev" & "Next" buttons above the code to move through different versions incrementally. This is useful when there are many rectangles between versions that are irrelevant to the code snippet currently shown in the Code History Diff View. Whenever the version changes using the navigation buttons, the marker position in the timeline is also updated correspondingly.
+Alternatively, you can use the ![](http://www.cs.cmu.edu/~azurite/images/button-prev.png) & ![](http://www.cs.cmu.edu/~azurite/images/button-next.png) buttons above the code to move through different versions incrementally. This is useful when there are many rectangles between versions that are irrelevant to the code snippet currently shown in the Code History Diff View. Whenever the version changes using the navigation buttons, the marker position in the timeline is also updated correspondingly.
 
 
 ## Reverting the Code
 
-When you want to revert the code snippet to the version currently shown in the right panel, you can do it by clicking the "Revert" button. This feature can be considered as a regional undo with a preview.
+When you want to revert the code snippet to the version currently shown in the right panel, you can do it by clicking the ![](http://www.cs.cmu.edu/~azurite/images/button-revert.png) button. This feature can be considered as a regional undo with a preview.
 
 
 ## Launching Interactive Selective Undo
 
-(under construction...)
+(to be written...)
 
 
 ## Multiple Instances of Code History Diff View
