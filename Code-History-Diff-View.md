@@ -24,17 +24,28 @@ NOTE: In the current version of Azurite, the code history diff view might appear
 
 ## Navigating Through the History
 
+There are two different ways to move back and forth through the history.
+
+First, you can drag the orange time marker in the [[Timeline View]] with mouse to see how the code looked at the time at which the marker is pointing. This is similar to how time markers work in video editors. The code snippet shown on the right panel changes instantaneously as the marker is moved, and diffs are recalculated as well.
+
+Alternatively, you can use the "Prev" & "Next" buttons above the code to move through different versions incrementally. This is useful when there are many rectangles between versions that are irrelevant to the code snippet currently shown in the Code History Diff View. Whenever the version changes using the navigation buttons, the marker position in the timeline is also updated correspondingly.
+
 
 ## Reverting the Code
+
+When you want to revert the code snippet to the version currently shown in the right panel, you can do it by clicking the "Revert" button. This feature can be considered as a regional undo with a preview.
 
 
 ## Launching Interactive Selective Undo
 
+(under construction...)
+
 
 ## Multiple Instances of Code History Diff View
 
+Azurite allows multiple Code History Diff Views to be launched for different regions of code as separate tabs. These views can be dragged to be side-by-side or even in a window outside of Eclipse. This is useful when there are multiple code snippets coupled together around a certain feature.
 
-(under construction...)
+In this case, all open Code History Diff Views share the same time marker in the [[Timeline View]], and you can intuitively see how those code snippets as a whole have evolved over time.
 
 
 ***
