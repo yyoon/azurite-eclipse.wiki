@@ -54,6 +54,18 @@ In this screenshot, the blue rectangle corresponds to an edit performed at 9:51p
 This edit replaced a constant number "800" with a variable named "width".
 
 
+## Zooming & Scrolling
+
+You can scroll or zoom the timeline view arbitrarily. Scrolling can be done by using either the scrollbars presented in the timeline, or the mouse shortcuts.
+
+| Action               | Shortcut                   |
+| -------------------- | -------------------------- |
+| Horizontal Scrolling | Mouse Wheel                |
+| Vertical Scrolling   | Shift + Mouse Wheel        |
+| Horizontal Zooming   | Ctrl + Mouse Wheel         |
+| Vertical Zooming     | Ctrl + Shift + Mouse Wheel |
+
+
 ## Linear History Model
 
 Note that unlike the regular undo stack, the edit history contains all the edits that have ever been performed, in chronological order. Any undo operations are also added to the end of the timeline, just like any other operation, and the operation which was undone is skill kept in the view. This makes it possible to see all previous operations and states of the files.
@@ -79,6 +91,6 @@ We kept the real-time mode as an option because it can be useful in some situati
 
 ***
 
-* Next: [[Selection Modes]]
+* Next: [[Selection Modes & Azurite Commands]]
 
 [[Back to Home|Home]]
