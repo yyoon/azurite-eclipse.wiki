@@ -15,3 +15,6 @@ To send your log files to the experimenter, please follow the steps below.
 
 5. Please [send an email to the experimenter](mailto:youngseok@cs.cmu.edu) with the zip file(s) attached.
    
+***
+
+[[Back to Home|Home]]
