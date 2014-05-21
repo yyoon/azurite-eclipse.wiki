@@ -10,7 +10,7 @@ Although it can be invoked from the menu, it is intended to be used with the sho
 
 ***
 
-* Prev: History Search
-* Next: Interactive Selective Undo
+* Prev: [[History Search]]
+* Next: [[Interactive Selective Undo]]
 
 [[Back to Home|Home]]
