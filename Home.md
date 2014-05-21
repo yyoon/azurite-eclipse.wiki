@@ -1,4 +1,5 @@
 ## Azurite Documentation
+
 * Install / Update / Uninstall
     * [[Installing Azurite]]
     * [[Updating Azurite]]
@@ -14,4 +15,9 @@
 * [[Sending the Log Files|Sending Logs]]
 
 
-[[Azurite Home|http://www.cs.cmu.edu/~azurite/]]
+## Tutorial Videos
+
+
+## External Links
+
+* [[Azurite Home|http://www.cs.cmu.edu/~azurite/]]
