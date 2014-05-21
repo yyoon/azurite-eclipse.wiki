@@ -47,7 +47,7 @@ The resulting changes from this undo command are also added to the end of the hi
 
 Similar to the previous command, this command undoes the edits performed on the selected region of code, one edit at a time. You can select a region of code, invoke this command one or more times until the selected code gets back to the desired version.
 
-Although this command can be invoked from the menu, it is intended to be used with the shortcut key.
+Although it can be invoked from the menu, it is intended to be used with the shortcut key.
 
 
 ### Launch Code History Diff
