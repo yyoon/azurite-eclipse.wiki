@@ -14,5 +14,6 @@ Note that the searched-for text does not necessarily have to exist now in the co
 ***
 
 * Prev: [[Code History Diff View]]
+* Next: [[Undo In Region]]
 
 [[Back to Home|Home]]
