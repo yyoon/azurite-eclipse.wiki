@@ -12,6 +12,22 @@ The right panel shows the preview of the selective undo with the _currently sele
 
 On the top panel is the list of all the affected files and code chunks within each file in a tree form.
 
+You can apply all the previewed changes resulting from the selective undo by clicking "OK".
+
+
+## Launching Interactive Selective Undo Dialog
+
+The Interactive Selective Undo dialog can be launched at any time. The command is located in several places.
+
+**Main Menu**:  
+![](http://www.cs.cmu.edu/~azurite/images/menu-interactive-selective-undo.png)
+
+**Timeline Toolbar**:  
+![](http://www.cs.cmu.edu/~azurite/images/toolbar-interactive-selective-undo.png)
+
+**Context Menu in Timeline View**:  
+![](http://www.cs.cmu.edu/~azurite/images/context-menu-interactive-selective-undo.png)
+
 
 ## Modeless Dialog
 
@@ -28,7 +44,10 @@ You can select an arbitrary region of the code in the left panel, right-click to
 
 ![](http://www.cs.cmu.edu/~azurite/images/interactive-selective-undo02.png)
 
-Behind the scenes, it searches for all edits affecting the selected region of code and excludes those operations from what will be undone. This feature provides a significant usability improvement, because you can easily get the desired results by roughly over-specifying the selected rectangles, and then marking all the code fragments desired to be in the resulting code.
+
+Behind the scenes, it searches for all edits affecting the selected region of code and excludes those operations from what will be undone. The corresponding rectangles are removed from the selection, and the preview result updates immediately.
+
+This feature provides a significant usability improvement, because you can easily get the desired results by roughly over-specifying the selected rectangles, and then marking all the code fragments desired to be in the resulting code.
 
 
 ***
