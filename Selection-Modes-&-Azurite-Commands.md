@@ -16,9 +16,14 @@ Some part of code can be selected within the Eclipse code editor, which programm
 
 Although this selection mechanism itself is not a new feature, Azurite provides a number of commands that operate on the currently selected code in the editor.
 
+**Main menu:**  
 ![](http://www.cs.cmu.edu/~azurite/images/menu-selected-code.png)
 
+**Timeline toolbar:**  
 ![](http://www.cs.cmu.edu/~azurite/images/toolbar-selected-code.png)
+
+**Editor context menu (right-click on the code editor):**
+![](http://www.cs.cmu.edu/~azurite/images/context-menu.png)
 
 These menus are enabled only if there is some code selected in the active code editor.
 
