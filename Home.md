@@ -5,7 +5,9 @@
     * [[Updating Azurite]]
     * [[Uninstalling Azurite]]
 * Using Azurite
-    * [[Timeline View]]
+    * [[Timeline View (Basics)|Timeline View]]
+        * [[Using the Time Marker]]
+        * [[Time Range]]
     * [[Selection Modes & Azurite Commands]]
     * [[Code History Diff View]]
     * [[History Search]]
