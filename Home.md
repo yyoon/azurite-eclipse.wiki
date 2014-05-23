@@ -18,7 +18,7 @@
 
 
 ## Tutorial Videos
-* [Tutorial: Code History Diff View](http://youtu.be/eMtzIKHquOI?hd=1)
+* <a href="http://youtu.be/eMtzIKHquOI?hd=1" target="_blank">Tutorial: Code History Diff View</a>
 
 
 ## External Links
