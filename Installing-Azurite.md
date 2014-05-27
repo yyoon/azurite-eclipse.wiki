@@ -2,7 +2,8 @@
 
 Java: JRE 7 or higher
 
-On Windows, Azurite requires Internet Explorer 9 or higher to display the timeline correctly.
+* Windows: Azurite requires Internet Explorer 9 or higher to display the timeline correctly.
+* Linux: Azurite does not run very well on Linux machines, which is a known issue. We will fix this issue as soon as possible.
 
 ## Step by Step Instructions
 
