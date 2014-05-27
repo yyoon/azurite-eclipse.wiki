@@ -2,8 +2,19 @@
 
 Java: JRE 7 or higher
 
-* Windows: Azurite requires Internet Explorer 9 or higher to display the timeline correctly.
-* Linux: Azurite does not run very well on Linux machines, which is a known issue. We will fix this issue as soon as possible.
+### OS Specific Requirements
+
+* Windows: Internet Explorer 9 or higher should be installed.
+
+* Ubuntu: WebKit should be used as the SWT browser rendering.
+    1. Install libwebkitgtk-1.0-0 (`sudo apt-get install libwebkitgtk-1.0-0)
+    2. Open `eclipse.ini` under your Eclipse installation directory, and add the following lines at the bottom.
+       `-Dorg.eclipse.swt.browser.DefaultType=webkit`  
+       `-Dorg.eclipse.swt.UseWebKitGTK=true`
+
+* Other Linux: Not tested, but should work similar to Ubuntu. Please refer to the [SWT FAQ](https://www.eclipse.org/swt/faq.php#howusewebkit) for more details.
+
+NOTE: Mozilla-based SWT browser won't work well with Azurite due to [this issue](https://bugzilla.mozilla.org/show_bug.cgi?id=501421).
 
 ## Step by Step Instructions
 
