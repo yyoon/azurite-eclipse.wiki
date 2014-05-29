@@ -13,6 +13,7 @@
     * [[History Search]]
     * [[Undo In Region]]
     * [[Interactive Selective Undo]]
+    * [[Reading the Previous Logs]]
 * [[Example Use Cases]]
 * [[Sending the Log Files|Sending Logs]]
 * [[Cleaning up the Log Files]]
