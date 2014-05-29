@@ -7,11 +7,15 @@ Java: JRE 7 or higher
 * Windows: Internet Explorer 9 or higher should be installed.
 
 * Ubuntu: WebKit should be used as the SWT browser rendering.
-    1. Install libwebkitgtk-1.0-0 (`sudo apt-get install libwebkitgtk-1.0-0)
+    1. Install libwebkitgtk-1.0-0
+
+        `sudo apt-get install libwebkitgtk-1.0-0`
     2. Open `eclipse.ini` under your Eclipse installation directory, and add the following lines at the bottom.
 
-       `-Dorg.eclipse.swt.browser.DefaultType=webkit`  
-       `-Dorg.eclipse.swt.UseWebKitGTK=true`
+        ```
+        -Dorg.eclipse.swt.browser.DefaultType=webkit
+        -Dorg.eclipse.swt.UseWebKitGTK=true
+        ```
 
 * Other Linux: Not tested, but should work similar to Ubuntu. Please refer to the [SWT FAQ](https://www.eclipse.org/swt/faq.php#howusewebkit) for more details.
 
