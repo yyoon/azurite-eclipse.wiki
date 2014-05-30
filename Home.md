@@ -17,6 +17,7 @@
 * [[Example Use Cases]]
 * [[Sending the Log Files|Sending Logs]]
 * [[Cleaning up the Log Files]]
+* [[Future Work]]
 
 
 ## Tutorial Videos
