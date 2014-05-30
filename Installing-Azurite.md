@@ -1,6 +1,7 @@
 ## Requirements
 
 Java: JRE 7 or higher
+Eclipse: 4.2 or higher
 
 ### OS Specific Requirements
 
