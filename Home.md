@@ -11,8 +11,9 @@
         * [[Time Range]]
     * [[Selection Modes]]
         * [[Code Selection in the Editor|Code Selection]]
-        * [[
-    * [[Selection Modes & Azurite Commands]]
+        * [[Rectangle Selection in the Timeline View|Rectangle Selection]]
+        * [[Time Selection in the Timeline View|Time Selection]]
+        * [[Time Range Selection in the Timeline View|Time Range Selection]]
     * [[Code History Diff View]]
     * [[History Search]]
     * [[Undo In Region]]
