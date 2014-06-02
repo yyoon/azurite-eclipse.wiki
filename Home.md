@@ -7,8 +7,6 @@
 * [[Quick Reference: Azurite Commands|Quick Reference]]
 * Using Azurite
     * [[Timeline View (Basics)|Timeline View]]
-        * [[Using the Time Marker]]
-        * [[Time Range]]
     * [[Selection Modes]]
         * [[Code Selection in the Editor|Code Selection]]
         * [[Rectangle Selection in the Timeline View|Rectangle Selection]]
