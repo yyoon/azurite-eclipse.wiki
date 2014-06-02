@@ -17,7 +17,7 @@
     * [[Reading the Previous Logs]]
     * [[Handling Regional Conflicts]]
 * [[Example Use Cases]]
-* [[Sending the Log Files (Only applies for the study participants)|Sending Logs]]
+* [[Sending the Log Files (Only for the study participants)|Sending Logs]]
 * [[Cleaning up the Log Files]]
 * [[Known Issues]]
 * [[Future Work]]
