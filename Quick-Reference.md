@@ -33,6 +33,12 @@
 |         | └ [[Zoom In Vertically|Timeline View#zooming--scrolling]]    | Ctrl + Shift + Mouse Wheel Up   |
 |         | └ [[Zoom Out Vertically|Timeline View#zooming--scrolling]]   | Ctrl + Shift + Mouse Wheel Down |
 |         | Refresh Timeline |
+| ![][13] | [[Interactive Selective Undo]] |
+| ![][14] | [[History Search]] |
+| ![][15] | [[Read Previous Log]] |
+| ![][16] | Describe what you are doing |
+|         | About Azurite |
+
 
 [1]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/selected_code.png
 [2]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/time_machine.png
@@ -46,3 +52,7 @@
 [10]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/old_go_last.png
 [11]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/old_go_up.png
 [12]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/old_go_down.png
+[13]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/undo_in_region.png
+[14]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/history_search.png
+[15]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/previous.png
+[16]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/annotation.png
