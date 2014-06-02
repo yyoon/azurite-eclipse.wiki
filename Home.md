@@ -9,6 +9,9 @@
     * [[Timeline View (Basics)|Timeline View]]
         * [[Using the Time Marker]]
         * [[Time Range]]
+    * [[Selection Modes]]
+        * [[Code Selection in the Editor|Code Selection]]
+        * [[
     * [[Selection Modes & Azurite Commands]]
     * [[Code History Diff View]]
     * [[History Search]]
