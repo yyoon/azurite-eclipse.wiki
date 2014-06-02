@@ -15,6 +15,7 @@
     * [[Undo In Region]]
     * [[Interactive Selective Undo]]
     * [[Reading the Previous Logs]]
+* Advanced Topics
     * [[Handling Regional Conflicts]]
 * [[Example Use Cases]]
 * [[Sending the Log Files (Only for the study participants)|Sending Logs]]
