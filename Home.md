@@ -4,6 +4,7 @@
     * [[Installing Azurite]]
     * [[Updating Azurite]]
     * [[Uninstalling Azurite]]
+* [[Quick Reference: Azurite Commands|Quick Reference]]
 * Using Azurite
     * [[Timeline View (Basics)|Timeline View]]
         * [[Using the Time Marker]]
