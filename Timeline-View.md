@@ -38,6 +38,8 @@ Insert, Delete, and Replace operations are color-coded as green, red, and blue, 
 * ![dim green](http://www.cs.cmu.edu/~azurite/images/rect-diff-insert.png): Insertions resulted from external file changes
 * ![dim red](http://www.cs.cmu.edu/~azurite/images/rect-diff-delete.png): Deletions resulted from external file changes
 
+The external changes can be added in various situations. For example, if you replace a source file to another version using a version control system (e.g., Subversion, Git), Azurite will calculate the diff's between the last known file state and the new file state, and display them as external changes in the Timeline View.
+
 
 ### Location & Size of Each Rectangle
 
