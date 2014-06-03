@@ -48,3 +48,11 @@ Although it can be invoked from the menu, it is intended to be used with the sho
 ### Launch Code History Diff
 
 This command launches a [[Code History Diff View]], where you can see the fine-grained evolution history in a side-by-side diff panel. See [[Code History Diff View]] for more details.
+
+
+***
+
+* Prev: [[Selection Modes & Commands|Selection Modes]]
+* Next: [[Rectangle Selection]]
+
+[[Back to Home|Home]]
