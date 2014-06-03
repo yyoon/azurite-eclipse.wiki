@@ -91,6 +91,6 @@ We kept the real-time mode as an option because it can be useful in some situati
 
 ***
 
-* Next: [[Selection Modes & Azurite Commands]]
+* Next: [[Selection Modes & Commands|Selection Modes]]
 
 [[Back to Home|Home]]
