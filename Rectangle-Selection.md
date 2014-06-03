@@ -35,3 +35,10 @@ This is the most essential feature of Azurite. All the other undo commands provi
 ### Jump to the Code
 
 This command is enabled only when there is exactly one rectangle selected. When invoked, it opens up the source file in the Eclipse code editor (if is't not open already), and moves the cursor to the location where the edit was performed.
+
+***
+
+* Prev: [[Code Selection]]
+* Next: [[Time Selection]]
+
+[[Back to Home|Home]]
