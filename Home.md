@@ -7,7 +7,7 @@
 * [[Quick Reference: Azurite Commands|Quick Reference]]
 * Using Azurite
     * [[Timeline View (Basics)|Timeline View]]
-    * [[Selection Modes]]
+    * [[Selection Modes & Commands|Selection Modes]]
         * [[Code Selection]]
         * [[Rectangle Selection]]
         * [[Time Selection]]
