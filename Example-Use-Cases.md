@@ -36,6 +36,6 @@ Since all the `println` insertions would appear close to each other in the timel
 
 ***
 
-* Prev: Interactive Selective Undo
+* Prev: [[Interactive Selective Undo]]
 
 [[Back to Home|Home]]
