@@ -33,12 +33,14 @@ Alternatively, you can use the ![](http://www.cs.cmu.edu/~azurite/images/button-
 
 ## Reverting the Code
 
-When you want to revert the code snippet to the version currently shown in the right panel, you can do it by clicking the ![](http://www.cs.cmu.edu/~azurite/images/button-revert.png) button. This feature can be considered as a regional undo with a preview.
+When you want to revert the code snippet to the version currently shown in the right panel, you can do it by clicking the ![][revert] button. This feature can be considered as a regional undo with a preview.
 
 
 ## Launching Interactive Selective Undo
 
-(to be written...)
+Sometimes, instead of directly reverting the entire block with the revert button, you might want to fine-tune the selective undo results. In this case, you can use the ![](http://www.cs.cmu.edu/~azurite/images/button-isd.png) button to launch the [[Interactive Selective Undo]] dialog.
+
+This will automatically select all the rectangles that would have been selectively undone if you clicked the ![][revert] button.
 
 
 ## Multiple Instances of Code History Diff View
@@ -54,3 +56,6 @@ In this case, all open Code History Diff Views share the same time marker in the
 * Next: [[History Search]]
 
 [[Back to Home|Home]]
+
+
+[revert]: http://www.cs.cmu.edu/~azurite/images/button-revert.png
