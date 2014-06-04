@@ -13,22 +13,32 @@ You can right-click on the selected time range to invoke the context menu.
 
 ### Select All Rectangles Inside
 
-This command _selects_ all the rectangles _inside_ the selected time range. Note that this command first clears all the existing rectangle selections.
+_Selects_ all the rectangles _inside_ the selected time range. Note that this command first clears all the existing rectangle selections.
 
 
 ### Select All Rectangles Outside
 
-This command _selects_ all the rectangles _outside_ the selected time range. Note that this command first clears all the existing rectangle selections.
+_Selects_ all the rectangles _outside_ the selected time range. Note that this command first clears all the existing rectangle selections.
 
 
 ### Deselect All Rectangles Inside
 
-This command _deselects_ all the rectangles _inside_ the selected time range. Note that this command retains all the existing rectangle selections outside the selected range.
+_Deselects_ all the rectangles _inside_ the selected time range. Note that this command retains all the existing rectangle selections outside the selected range.
 
 
 ### Deselect All Rectangles Outside
 
-This command _deselects_ all the rectangles _outside_ the selected time range. Note that this command retains all the existing rectangle selections inside the selected range.
+_Deselects_ all the rectangles _outside_ the selected time range. Note that this command retains all the existing rectangle selections inside the selected range.
+
+
+### Show All Files Edited In Range
+
+Brings all the rows whose associated source files were edited during the currently selected time range to the top.
+
+
+### Open All Files Edited In Range
+
+Opens all the source files which were edited during the currently selected time range in the Eclipse code editor.
 
 
 ***
