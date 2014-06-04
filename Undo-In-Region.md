@@ -1,6 +1,6 @@
 ## Undo in Region
 
-(This is the same as [[Stepwise Undo in Region|Selection Modes & Azurite Commands#stepwise-undo-in-region]])
+(This is the same as [[Stepwise Undo in Region|Code Selection#stepwise-undo-in-region]])
 
 **Shortcut Key: (⌥⇧⌘Z on Mac, Ctrl+Alt+Shift+Z on Others)**
 
