@@ -13,7 +13,7 @@ The diffs between the two code snippets are marked, as in usual visual diff UIs.
 
 ## Launching the Code History Diff View
 
-You can select an arbitrary region of code from the code editor, and invoke [[Launch Code History Diff|Selection Modes & Azurite Commands#launch-code-history-diff]] command to see this view for the specified region.
+You can select an arbitrary region of code from the code editor, and invoke [[Launch Code History Diff|Code Selection#launch-code-history-diff]] command to see this view for the specified region.
 
 **Click to watch the video ↓**
 
@@ -50,7 +50,7 @@ In this case, all open Code History Diff Views share the same time marker in the
 
 ***
 
-* Prev: [[Selection Modes & Azurite Commands]]
+* Prev: [[Time Range Selection]]
 * Next: [[History Search]]
 
 [[Back to Home|Home]]
