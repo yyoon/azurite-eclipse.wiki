@@ -1,4 +1,4 @@
-## Azurite Documentation
+## Basic Usage of Azurite
 
 * Install / Update / Uninstall
     * [[Installing Azurite]]
@@ -17,13 +17,20 @@
     * [[Undo In Region]]
     * [[Interactive Selective Undo]]
     * [[Reading the Previous Logs]]
-* Advanced Topics
-    * [[Handling Regional Conflicts]]
 * [[Example Use Cases]]
-* [[Sending the Log Files (Only for the study participants)|Sending Logs]]
 * [[Cleaning up the Log Files]]
+
+
+## Advanced & Other Topics
+
+* [[Handling Regional Conflicts]]
 * [[Known Issues]]
 * [[Future Work]]
+
+
+## For the study participants only
+
+* [[Sending the Log Files (Only for the study participants)|Sending Logs]]
 
 
 ## Tutorial Videos
