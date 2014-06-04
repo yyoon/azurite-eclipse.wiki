@@ -35,9 +35,14 @@
 |         | Refresh Timeline |
 | ![][13] | [[Interactive Selective Undo]] |
 | ![][14] | [[History Search]] |
-| ![][15] | [[Read Previous Log]] |
+| ![][15] | [[Read Previous Log|Reading the Previous Logs]] |
 | ![][16] | Describe what you are doing |
 |         | About Azurite |
+
+
+***
+
+[[Back to Home|Home]]
 
 
 [1]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/icons/selected_code.png
