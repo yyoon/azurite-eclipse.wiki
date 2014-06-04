@@ -48,7 +48,7 @@ NOTE: Mozilla-based SWT browser won't work well with Azurite due to [this issue]
 
    Follow the instructions shown in the wizard.
 
-### Related Pages
+***
 
 * [[Updating Azurite|Updating Azurite]]
 * [[Uninstalling Azurite|Uninstalling Azurite]]
