@@ -14,9 +14,9 @@
 
    ![](http://www.cs.cmu.edu/~azurite/images/update.png)
 
-### Related Pages
+***
 
-* [[Installing Azurite|Installing Azurite]]
-* [[Uninstalling Azurite|Uninstalling Azurite]]
+* [[Installing Azurite]]
+* [[Uninstalling Azurite]]
 
 [[Back to Home|Home]]
