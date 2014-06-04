@@ -10,6 +10,13 @@ You can right-click on the selected time range to invoke the context menu.
 
 ![](http://www.cs.cmu.edu/~azurite/images/time-range02.png)
 
+Alternatively, the same set of menus can be found in the main menu, and the [[Timeline View]] toolbar.
+
+![](http://www.cs.cmu.edu/~azurite/images/menu-selected-time-range.png)
+
+![](http://www.cs.cmu.edu/~azurite/images/toolbar-selected-time-range.png)
+
+
 
 ### Select All Rectangles Inside
 
