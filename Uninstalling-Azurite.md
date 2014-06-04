@@ -12,9 +12,9 @@
 
    ![](http://www.cs.cmu.edu/~azurite/images/uninstall.png)
 
-### Related Pages
+***
 
-* [[Installing Azurite|Installing Azurite]]
-* [[Updating Azurite|Updating Azurite]]
+* [[Installing Azurite]]
+* [[Updating Azurite]]
 
 [[Back to Home|Home]]
