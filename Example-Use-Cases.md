@@ -11,7 +11,7 @@ These questions can be easily answered by selecting the code and launching the c
 
 ## Determining What Recent Changes Were Made
 
-You can use the [[Read Previous Log]] command, which loads the history of the past editing sessions to see what recent changes have been made to the workspace.
+You can use the [[Read Previous Log|Reading the Previous Logs]] command, which loads the history of the past editing sessions to see what recent changes have been made to the workspace.
 
 Since the most recently edited file is always shown at the top in the timeline, the recently changed files can be easily identified by reading the file names from the top. If more detailed information is needed, the user can [[Jump to the Code|Selection Modes & Azurite Commands#jump-to-the-code]] by double-clicking the last rectangle of each file row. Furthermore, the [[Code History Diff View]] can be used to see the actual code edits, if necessary.
 
