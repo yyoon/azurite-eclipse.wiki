@@ -36,6 +36,7 @@ Since all the `println` insertions would appear close to each other in the timel
 
 ***
 
-* Prev: [[Interactive Selective Undo]]
+* Prev: [[Reading the Previous Logs]]
+* Next: [[Cleaning up the Log Files]]
 
 [[Back to Home|Home]]
