@@ -53,6 +53,6 @@ This feature provides a significant usability improvement, because you can easil
 ***
 
 * Prev: [[Undo In Region]]
-* Next: [[Example Use Cases]]
+* Next: [[Reading the Previous Logs]]
 
 [[Back to Home|Home]]
