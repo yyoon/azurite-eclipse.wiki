@@ -68,6 +68,37 @@ You can scroll or zoom the timeline view arbitrarily. Scrolling can be done by u
 | Vertical Zooming     | Ctrl + Shift + Mouse Wheel |
 
 
+## Coding Events
+
+One of the common ways of backtracking is to go back to a certain point in the past when a specific event happened. As Kent Beck says in his book "Test-Driven Development: By Example":
+
+> it would be great if the programming environment helped me with this, working as a checkpoint for the code every time all of the tests run.
+
+To support this, Azurite detects significant coding events and displays them in the Timeline View. The following table summarizes the supported coding events.
+
+| Icon            | Coding Event                            |
+| :-------------- | :-------------------------------------- |
+| ![][junit_pass] | Passed JUnit test                       |
+| ![][junit_fail] | Failed JUnit test                       |
+| ![][app_run]    | Application run                         |
+| ![][file_save]  | File save                               |
+| ![][commit]     | Version control commands such as Commit |
+| ![][tag]        | User-defined tag                        |
+
+An event is displayed on the timeline as a vertical line with an icon representing that event at the bottom. Further event types can be trivially added in the future.
+
+You can left-click on any event icon to move the [[time marker|Time Selection]] to that location. Right-clicking any of the icons brings up a context menu with convenient commands such as [[Undo All Files To This Point|Time Selection#undo-all-files-to-this-point]].
+
+
+## Tagging
+
+You can also _tag_ the current point in time, so that it can be easily referred back to when needed, which was one of the most requested features from our users. A tag works exactly same as the other events, and shows a tag-shaped icon (![][tag]). You can give a name to each tag, which is shown on mouse hover, or leave it anonymous.
+
+To tag the current point, you should use the "Describe what you are doing" menu.
+
+![](http://www.cs.cmu.edu/~azurite/images/menu-tag.png)
+
+
 ## Linear History Model
 
 Note that unlike the regular undo stack, the edit history contains all the edits that have ever been performed, in chronological order. Any undo operations are also added to the end of the timeline, just like any other operation, and the operation which was undone is skill kept in the view. This makes it possible to see all previous operations and states of the files.
@@ -96,3 +127,12 @@ We kept the real-time mode as an option because it can be useful in some situati
 * Next: [[Selection Modes & Commands|Selection Modes]]
 
 [[Back to Home|Home]]
+
+
+
+[junit_pass]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/html/images/event_icons/junitsucc.gif
+[junit_fail]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/html/images/event_icons/juniterr.gif
+[app_run]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/html/images/event_icons/run_exc.gif
+[file_save]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/html/images/event_icons/save_edit.gif
+[commit]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/html/images/event_icons/commit.gif
+[tag]: https://raw.githubusercontent.com/yyoon/azurite-eclipse/develop/edu.cmu.scs.azurite/html/images/event_icons/tag.png
