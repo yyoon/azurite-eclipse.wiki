@@ -68,6 +68,11 @@ You can scroll or zoom the timeline view arbitrarily. Scrolling can be done by u
 | Vertical Zooming     | Ctrl + Shift + Mouse Wheel |
 
 
+## NOW Indicator
+
+A vertical line at the right edge of the current session indicates **_now_**, which is drawn in yellow to be distinguishable.
+
+
 ## Coding Events
 
 One of the common ways of backtracking is to go back to a certain point in the past when a specific event happened. As Kent Beck says in his book "Test-Driven Development: By Example":
