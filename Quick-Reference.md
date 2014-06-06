@@ -36,7 +36,7 @@
 | ![][13] | [[Interactive Selective Undo]] |
 | ![][14] | [[History Search]] |
 | ![][15] | [[Read Previous Log|Reading the Previous Logs]] |
-| ![][16] | Describe what you are doing |
+| ![][16] | [[Describe what you are doing|Timeline View#tagging]] |
 |         | About Azurite |
 
 
