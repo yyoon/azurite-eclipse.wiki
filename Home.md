@@ -28,7 +28,7 @@
 * [[Future Work]]
 
 
-## For the study participants only
+## Research Study Participation
 
 * [[Sending the Log Files (Only for the study participants)|Sending Logs]]
 
