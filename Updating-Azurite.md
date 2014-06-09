@@ -16,7 +16,7 @@
 
 ***
 
-* [[Installing Azurite]]
-* [[Uninstalling Azurite]]
+* Prev: [[Installing Azurite]]
+* Next: [[Uninstalling Azurite]]
 
 [[Back to Home|Home]]
