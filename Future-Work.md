@@ -24,4 +24,6 @@ As it stands now, Azurite has not been tested with really large edit histories i
 
 ***
 
+* Prev: [[Known Issues]]
+
 [[Back to Home|Home]]
