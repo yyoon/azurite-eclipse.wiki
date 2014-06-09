@@ -42,6 +42,9 @@
 
 ***
 
+* Prev: [[Uninstalling Azurite]]
+* Next: [[Timeline View(Basics)|Timeline View]]
+
 [[Back to Home|Home]]
 
 
