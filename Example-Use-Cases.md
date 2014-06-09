@@ -36,7 +36,7 @@ Since all the `println` insertions would appear close to each other in the timel
 
 ***
 
-* Prev: [[Reading the Previous Logs]]
+* Prev: [[Handling Regional Conflicts]]
 * Next: [[Cleaning up the Log Files]]
 
 [[Back to Home|Home]]
