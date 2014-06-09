@@ -50,7 +50,6 @@ NOTE: Mozilla-based SWT browser won't work well with Azurite due to [this issue]
 
 ***
 
-* [[Updating Azurite]]
-* [[Uninstalling Azurite]]
+* Next: [[Updating Azurite]]
 
 [[Back to Home|Home]]
