@@ -40,4 +40,7 @@ Also, often the rectangle selection comes from some search command (e.g., [[Sele
 
 ***
 
+* Prev: [[Reading the Previous Logs]]
+* Next: [[Example Use Cases]]
+
 [[Back to Home|Home]]
