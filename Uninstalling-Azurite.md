@@ -14,7 +14,7 @@
 
 ***
 
-* [[Installing Azurite]]
-* [[Updating Azurite]]
+* Prev: [[Updating Azurite]]
+* Next: [[Quick Reference: Azurite Commands|Quick Reference]]
 
 [[Back to Home|Home]]
