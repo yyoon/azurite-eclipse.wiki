@@ -17,13 +17,13 @@
     * [[Undo In Region]]
     * [[Interactive Selective Undo]]
     * [[Reading the Previous Logs]]
+    * [[Handling Regional Conflicts]]
 * [[Example Use Cases]]
 * [[Cleaning up the Log Files]]
 
 
-## Advanced & Other Topics
+## Other Topics
 
-* [[Handling Regional Conflicts]]
 * [[Known Issues]]
 * [[Future Work]]
 
