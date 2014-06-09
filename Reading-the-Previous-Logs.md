@@ -17,6 +17,6 @@ If you are concerned with the log files taking your hard drive space, please con
 ***
 
 * Prev: [[Interactive Selective Undo]]
-* Next: [[Example Use Cases]]
+* Next: [[Handling Regional Conflicts]]
 
 [[Back to Home|Home]]
