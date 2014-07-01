@@ -34,6 +34,7 @@
 
 
 ## Tutorial Videos
+* <a href="http://youtu.be/blbIBdlUGIc?hd=1" target="_blank">Azurite Demo (Featured)</a>
 * <a href="http://youtu.be/eMtzIKHquOI?hd=1" target="_blank">Tutorial: Code History Diff View</a>
 
 
