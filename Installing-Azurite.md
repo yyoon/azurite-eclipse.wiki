@@ -12,14 +12,15 @@ Eclipse: 4.2 or higher
     1. Install libwebkitgtk-1.0-0
 
         `sudo apt-get install libwebkitgtk-1.0-0`
-    2. Open `eclipse.ini` under your Eclipse installation directory, and add the following lines at the bottom.
+    2. Open `eclipse.ini` under your Eclipse installation directory, and add the following lines at the bottom, after the `-vmargs` line.
 
         ```
         -Dorg.eclipse.swt.browser.DefaultType=webkit
         -Dorg.eclipse.swt.UseWebKitGTK=true
         ```
 
-* Other Linux: Not tested, but should work similar to Ubuntu. Please refer to the [SWT FAQ](https://www.eclipse.org/swt/faq.php#howusewebkit) for more details.
+* Other Linux: Should work similar to Ubuntu. (Confirmed working on openSUSE 13.1)  
+Please refer to the [SWT FAQ](https://www.eclipse.org/swt/faq.php#howusewebkit) for more details.
 
 NOTE: Mozilla-based SWT browser won't work well with Azurite due to [this issue](https://bugzilla.mozilla.org/show_bug.cgi?id=501421).
 
