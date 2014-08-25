@@ -86,7 +86,7 @@ To support this, Azurite detects significant coding events and displays them in 
 | ![][junit_pass] | Passed JUnit test                       |
 | ![][junit_fail] | Failed JUnit test                       |
 | ![][app_run]    | Application run                         |
-| ![][file_save]  | File save                               |
+| ![][file_save]  | File save (disabled by default)         |
 | ![][commit]     | Version control commands such as Commit |
 | ![][tag]        | User-defined tag                        |
 
