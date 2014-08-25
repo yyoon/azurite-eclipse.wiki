@@ -10,7 +10,7 @@ You can move the marker by (1) dragging the top triangle of the marker, (2) clic
 
 Once you select a particular time, you can invoke several commands by right-clicking on the top triangle of the marker to launch the context menu.
 
-![](http://www.cs.cmu.edu/~azurite/images/timeline-marker03.png)
+![](http://www.cs.cmu.edu/~azurite/images/timeline-marker04.png)
 
 
 ### Undo All Files to This Point
