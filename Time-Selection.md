@@ -13,9 +13,19 @@ Once you select a particular time, you can invoke several commands by right-clic
 ![](http://www.cs.cmu.edu/~azurite/images/timeline-marker04.png)
 
 
+### Tag This Point
+
+Tag the selected time and (optionally) leave a message for that moment, so that it can be easily referred back later on if needed. You can think of this feature as a light-weight version control commit that does not affect your real version control system history.
+
+
 ### Undo All Files to This Point
 
 As the menu name suggests, this command reverts all the source files currently displayed in the [[Timeline View]] to where the marker is currently pointing at.
+
+
+### Undo All Files to This Point Interactively
+
+Instead of simply undoing all files to this point, this command selects all the rectangles on the right side of the marker position, and then launches the [[Interactive Selective Undo]] dialog. This is useful when you want to backtrack to a certain point in time in the history while keeping some code changes. 
 
 
 ### Undo "[Current File]" to This Point
