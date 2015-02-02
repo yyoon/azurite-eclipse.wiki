@@ -7,7 +7,7 @@
 | ![][1]  | [[Selected Code in the Editor|Code Selection]] |
 |         | └ [[Select Corresponding Rectangles|Code Selection#select-corresponding-rectangles]] |
 |         | └ [[Undo Everything in Region|Code Selection#undo-everything-in-region]] |
-|         | └ [[Stepwise Undo in Region|Code Selection#stepwise-undo-in-region]] | **Mac**: ⌥⇧⌘Z, **Others**: Ctrl+Alt+Shift+Z |
+|         | └ [[Stepwise Undo in Region|Code Selection#stepwise-undo-in-region]] | **Mac**: ⌘R, **Others**: Ctrl+R |
 | ![][2]  | └ [[Launch Code History Diff View|Code History Diff View]] |
 | ![][3]  | [[Selected Rectangles in Timeline|Rectangle Selection]] |
 |         | └ [[Selective Undo|Rectangle Selection#selective-undo]] |
